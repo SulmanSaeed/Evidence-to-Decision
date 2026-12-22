@@ -1,0 +1,21 @@
+E2D v3.0 | CONCISE HANDOVER
+Decision ID: SYNTHETIC-D
+Gate: D
+Action: Fictional NAV check pilot for ten funds over four weeks. Retain manual controls. No rollout.
+Tool recommendation: Ready for authorised human review
+Mandatory gaps: 0
+Additional review items: 0
+Human decision: Not recorded
+Decision owner: QA-OWNER
+Risk owner: QA-RISK
+Rationale and dissent: Fictional input for software tests only
+Conditions: Parallel checks only
+Next evidence: Review pilot log
+Reassessment: Any mismatch
+Residual risk acceptance: accepted
+Acceptance evidence: Synthetic reference R1
+Next evidence responsible role: QA-NEXT
+Next evidence deadline: 2026-12-31
+Reassessment date: 2027-01-18
+Retained physical / functional validation: Keep manual checks and compare exceptions
+Refer to the full decision report for all checks and evidence. Not release authority.

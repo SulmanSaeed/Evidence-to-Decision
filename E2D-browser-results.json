@@ -1,0 +1,67 @@
+{
+  "sha256": "2e2a35d6005847daf3b0d4a5cdf018978bbc3d9d3a4e27c76117aa0a39bfd506",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "time": "2026-12-21T23:13:07.001Z",
+  "tests": [
+    {
+      "name": "Incomplete form blocked",
+      "pass": true
+    },
+    {
+      "name": "Compact view",
+      "pass": true
+    },
+    {
+      "name": "Expanded view",
+      "pass": true
+    },
+    {
+      "name": "A ready for review",
+      "pass": true
+    },
+    {
+      "name": "JSON version",
+      "pass": true
+    },
+    {
+      "name": "Unresolved risk",
+      "pass": true
+    },
+    {
+      "name": "B missing owner",
+      "pass": true
+    },
+    {
+      "name": "Visible approval warning",
+      "pass": true
+    },
+    {
+      "name": "Short warning and roles",
+      "pass": true
+    },
+    {
+      "name": "Full report warning",
+      "pass": true
+    },
+    {
+      "name": "Owner restored",
+      "pass": true
+    },
+    {
+      "name": "Stale report cleared",
+      "pass": true
+    },
+    {
+      "name": "C contradictory note",
+      "pass": true
+    },
+    {
+      "name": "Corrected note",
+      "pass": true
+    },
+    {
+      "name": "Mobile width",
+      "pass": true
+    }
+  ]
+}

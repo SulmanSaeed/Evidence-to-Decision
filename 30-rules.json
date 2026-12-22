@@ -1,0 +1,2649 @@
+{
+  "results": [
+    {
+      "name": "Complete baseline",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status blank",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status partial",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status missing",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status na",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 no note",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status blank",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status partial",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status missing",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status na",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 no note",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status blank",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status partial",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status missing",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status na",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 no note",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional m2 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m2 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m2 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status blank",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status partial",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status missing",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status na",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 no note",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status blank",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status partial",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status missing",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status na",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 no note",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional r2 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional r2 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional r2 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status blank",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status partial",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status missing",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status na",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 no note",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v2 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v2 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v2 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 partial",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 N/A no rationale",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 met no reference",
+      "gate": "A",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Missing id",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing date",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing action",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing baseline",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing criteriaText",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing model",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskBasis",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing next",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing trigger",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved mandatory controls",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed risk",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed reversibility",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved review",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence without review",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence with completed review",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Approval conflict in exported report",
+      "gate": "A",
+      "expected": "warning",
+      "actual": "warning",
+      "pass": true
+    },
+    {
+      "name": "Complete baseline",
+      "gate": "B",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m3 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m3 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m3 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m3 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m3 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 partial",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 N/A no rationale",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 met no reference",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status partial",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status missing",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status na",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 no note",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 partial",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 N/A no rationale",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 met no reference",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v2 partial",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v2 N/A no rationale",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v2 met no reference",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 partial",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 N/A no rationale",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 met no reference",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 partial",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 N/A no rationale",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 met no reference",
+      "gate": "B",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Missing id",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing date",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing action",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing baseline",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing criteriaText",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing model",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskBasis",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing next",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing trigger",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing techReviewer",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing owner",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskOwner",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved mandatory controls",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed risk",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed reversibility",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved review",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence without review",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence with completed review",
+      "gate": "B",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Approval conflict in exported report",
+      "gate": "B",
+      "expected": "warning",
+      "actual": "warning",
+      "pass": true
+    },
+    {
+      "name": "Complete baseline",
+      "gate": "C",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 partial",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 N/A no rationale",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 met no reference",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m5 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m5 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m5 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m5 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m5 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 partial",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 N/A no rationale",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional v1 met no reference",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status partial",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status missing",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status na",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 no note",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 partial",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 N/A no rationale",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w1 met no reference",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 partial",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 N/A no rationale",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional w2 met no reference",
+      "gate": "C",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Missing id",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing date",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing action",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing baseline",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing criteriaText",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing model",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskBasis",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing next",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing trigger",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing techReviewer",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing owner",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskOwner",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved mandatory controls",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed risk",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed reversibility",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved review",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence without review",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence with completed review",
+      "gate": "C",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Approval conflict in exported report",
+      "gate": "C",
+      "expected": "warning",
+      "actual": "warning",
+      "pass": true
+    },
+    {
+      "name": "Complete baseline",
+      "gate": "D",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p1 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required p2 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m1 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m2 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 partial",
+      "gate": "D",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 N/A no rationale",
+      "gate": "D",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m3 met no reference",
+      "gate": "D",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required m4 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 partial",
+      "gate": "D",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 N/A no rationale",
+      "gate": "D",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Optional m5 met no reference",
+      "gate": "D",
+      "expected": "review",
+      "actual": "review",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r1 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r2 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required r3 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v1 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v1 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v1 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v1 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v1 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required v2 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w1 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w1 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w1 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w1 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w1 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w2 status blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w2 status partial",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w2 status missing",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w2 status na",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Required w2 no note",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing id",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing date",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing action",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing baseline",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing criteriaText",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing model",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskBasis",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing next",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing trigger",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing techReviewer",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing owner",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing riskOwner",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved mandatory controls",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed risk",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unassessed reversibility",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Unresolved review",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence without review",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "High consequence with completed review",
+      "gate": "D",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Approval conflict in exported report",
+      "gate": "D",
+      "expected": "warning",
+      "actual": "warning",
+      "pass": true
+    },
+    {
+      "name": "Missing next evidence role",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing deadline",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Invalid calendar deadline",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past deadline",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing retained validation",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past reassessment",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional reassessment date omitted",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance blank",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance pending",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance declined",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance without reference",
+      "gate": "A",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Legacy record missing new fields",
+      "gate": "A",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "New fields in full report",
+      "gate": "A",
+      "expected": "present",
+      "actual": "present",
+      "pass": true
+    },
+    {
+      "name": "Missing next evidence role",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing deadline",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Invalid calendar deadline",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past deadline",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing retained validation",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past reassessment",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional reassessment date omitted",
+      "gate": "B",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance blank",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance pending",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance declined",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance without reference",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Legacy record missing new fields",
+      "gate": "B",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "New fields in full report",
+      "gate": "B",
+      "expected": "present",
+      "actual": "present",
+      "pass": true
+    },
+    {
+      "name": "Missing next evidence role",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing deadline",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Invalid calendar deadline",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past deadline",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing retained validation",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past reassessment",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional reassessment date omitted",
+      "gate": "C",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance blank",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance pending",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance declined",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance without reference",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Legacy record missing new fields",
+      "gate": "C",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "New fields in full report",
+      "gate": "C",
+      "expected": "present",
+      "actual": "present",
+      "pass": true
+    },
+    {
+      "name": "Missing next evidence role",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing deadline",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Invalid calendar deadline",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past deadline",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Missing retained validation",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Past reassessment",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Optional reassessment date omitted",
+      "gate": "D",
+      "expected": "ready",
+      "actual": "ready",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance blank",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance pending",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance declined",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Risk acceptance without reference",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "Legacy record missing new fields",
+      "gate": "D",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "New fields in full report",
+      "gate": "D",
+      "expected": "present",
+      "actual": "present",
+      "pass": true
+    }
+  ],
+  "mandatory": {
+    "A": [
+      "p1",
+      "p2",
+      "m1",
+      "m4",
+      "r1",
+      "r3"
+    ],
+    "B": [
+      "p1",
+      "p2",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "C": [
+      "p1",
+      "p2",
+      "m1",
+      "m2",
+      "m4",
+      "m5",
+      "r1",
+      "r2",
+      "r3",
+      "v2"
+    ],
+    "D": [
+      "p1",
+      "p2",
+      "m1",
+      "m2",
+      "m4",
+      "r1",
+      "r2",
+      "r3",
+      "v1",
+      "v2",
+      "w1",
+      "w2"
+    ]
+  },
+  "sha256": "f14b4c2cde7299f5abfe3ea3b84ec31db61dbd5a32b00784f193d9a28b73f39a"
+}

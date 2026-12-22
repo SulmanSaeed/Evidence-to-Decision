@@ -1,0 +1,149 @@
+[
+  {
+    "sha256": "2e2a35d6005847daf3b0d4a5cdf018978bbc3d9d3a4e27c76117aa0a39bfd506",
+    "checks": [
+      {
+        "id": "A",
+        "state": "ready",
+        "blocks": [],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "B",
+        "state": "blocked",
+        "blocks": [
+          "Identify owner."
+        ],
+        "review": [],
+        "fullWarning": true,
+        "briefWarning": true
+      },
+      {
+        "id": "C",
+        "state": "blocked",
+        "blocks": [
+          "Relevant verification and applicability checks — status Met may conflict with note. Inspect source reference and correct status or note."
+        ],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "unknown decider",
+        "state": "blocked",
+        "blocks": [
+          "Identify the person making the approval (role or coded ID)."
+        ],
+        "review": [],
+        "fullWarning": true,
+        "briefWarning": true
+      },
+      {
+        "id": "complete approval",
+        "state": "ready",
+        "blocks": [],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "optional concern",
+        "state": "review",
+        "blocks": [],
+        "review": [
+          "Relevant validation or bounded applicability evidence — status Met may conflict with note. Inspect source reference and correct status or note."
+        ],
+        "fullWarning": true,
+        "briefWarning": true
+      },
+      {
+        "id": "legitimate zero",
+        "state": "ready",
+        "blocks": [],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "known blind spot",
+        "state": "ready",
+        "blocks": [],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "mixed whitespace",
+        "state": "blocked",
+        "blocks": [
+          "Relevant verification and applicability checks — status Met may conflict with note. Inspect source reference and correct status or note."
+        ],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "known false alarm",
+        "state": "blocked",
+        "blocks": [
+          "Relevant verification and applicability checks — status Met may conflict with note. Inspect source reference and correct status or note."
+        ],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "native import",
+        "state": "ready",
+        "blocks": [],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "legacy 1.0",
+        "state": "blocked",
+        "blocks": [
+          "Residual risk ownership acceptance unresolved."
+        ],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "legacy 2.0",
+        "state": "blocked",
+        "blocks": [
+          "Residual risk ownership acceptance unresolved."
+        ],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      },
+      {
+        "id": "original demo",
+        "state": "blocked",
+        "blocks": [
+          "Mandatory controls are not established as satisfied.",
+          "Resolve independent review requirement.",
+          "Identify tech reviewer.",
+          "Identify owner.",
+          "Identify risk owner.",
+          "Consequences and reversibility assessed — mandatory for this gate.",
+          "Model identity, revision and assumptions traceable — mandatory for this gate.",
+          "Relevant verification and applicability checks — mandatory for this gate.",
+          "Relevant validation or bounded applicability evidence — mandatory for this gate.",
+          "Mandatory controls checked and satisfied — mandatory for this gate.",
+          "Technical reviewer, decision owner and risk owner identified — mandatory for this gate.",
+          "Escalation and reassessment arrangements — mandatory for this gate.",
+          "Residual risk ownership acceptance unresolved."
+        ],
+        "review": [],
+        "fullWarning": false,
+        "briefWarning": false
+      }
+    ]
+  }
+]

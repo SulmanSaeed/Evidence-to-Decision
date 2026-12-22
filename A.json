@@ -1,0 +1,88 @@
+{
+  "version": "3.0",
+  "id": "SYNTHETIC-D",
+  "date": "2026-12-21",
+  "gate": "D",
+  "action": "Fictional NAV check pilot for ten funds over four weeks. Retain manual controls. No rollout.",
+  "baseline": "Simulated manual check, revision 1",
+  "criteriaText": "Illustrative only. Ten successful days and independent sign-off before expansion.",
+  "model": "QA model, version 1, fictional team",
+  "riskBasis": "Manual fallback retained, independent check required",
+  "mandatory": "met",
+  "risk": "medium",
+  "reversibility": "yes",
+  "review": "yes",
+  "techReviewer": "QA-TECH",
+  "owner": "QA-OWNER",
+  "riskOwner": "QA-RISK",
+  "actual": "",
+  "rationale": "Fictional input for software tests only",
+  "conditions": "Parallel checks only",
+  "next": "Review pilot log",
+  "trigger": "Any mismatch",
+  "riskAcceptance": "accepted",
+  "riskAcceptanceRef": "Synthetic reference R1",
+  "nextOwner": "QA-NEXT",
+  "deadline": "2026-12-31",
+  "reviewDate": "2027-01-18",
+  "retainedValidation": "Keep manual checks and compare exceptions",
+  "checks": {
+    "p1": {
+      "status": "met",
+      "note": "Synthetic fixture p1"
+    },
+    "p2": {
+      "status": "met",
+      "note": "Synthetic fixture p2"
+    },
+    "m1": {
+      "status": "met",
+      "note": "Synthetic fixture m1"
+    },
+    "m2": {
+      "status": "met",
+      "note": "120 tests performed in fictional test plan"
+    },
+    "m3": {
+      "status": "met",
+      "note": "Synthetic fixture m3"
+    },
+    "m4": {
+      "status": "met",
+      "note": "Synthetic fixture m4"
+    },
+    "m5": {
+      "status": "met",
+      "note": "Synthetic fixture m5"
+    },
+    "r1": {
+      "status": "met",
+      "note": "Synthetic fixture r1"
+    },
+    "r2": {
+      "status": "met",
+      "note": "Synthetic fixture r2"
+    },
+    "r3": {
+      "status": "met",
+      "note": "Synthetic fixture r3"
+    },
+    "v1": {
+      "status": "met",
+      "note": "Synthetic fixture v1"
+    },
+    "v2": {
+      "status": "met",
+      "note": "Synthetic fixture v2"
+    },
+    "w1": {
+      "status": "met",
+      "note": "Synthetic fixture w1"
+    },
+    "w2": {
+      "status": "met",
+      "note": "Synthetic fixture w2"
+    }
+  },
+  "decider": ""
+}

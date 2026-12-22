@@ -1,0 +1,87 @@
+{
+  "version": "3.0",
+  "id": "DEMO_ONLY-U-001",
+  "date": "2026-12-12",
+  "gate": "B",
+  "action": "DEMO ONLY: assess a proposed 2 mm sensor mounting-hole relocation. No release or design change authorised.",
+  "baseline": "Hypothetical sensor mounting plate; no real drawing or revision supplied.",
+  "criteriaText": "Illustrative minimum edge distance 6 mm; applicable design review and validation not established.",
+  "model": "Illustrative nominal distance 7 mm. No actual CAD model, tolerance analysis or model owner supplied.",
+  "riskBasis": "Illustrative consequence moderate; reversibility limited; independent review requirement unresolved.",
+  "mandatory": "missing",
+  "risk": "medium",
+  "reversibility": "limited",
+  "review": "pending",
+  "techReviewer": "",
+  "owner": "",
+  "riskOwner": "",
+  "actual": "Defer",
+  "rationale": "Hypothetical decision: nominal 1 mm margin is insufficient to establish evidence sufficiency. No approval claimed.",
+  "conditions": "No design change, production release or validation waiver.",
+  "next": "Proposed: obtain tolerance assessment, applicable model checks and retained physical validation; identify decision authorities and resolve independent review.",
+  "trigger": "Reassess after evidence and decision-authority requirements are resolved.",
+  "riskAcceptance": "pending",
+  "riskAcceptanceRef": "",
+  "nextOwner": "Proposed design lead (fictional role)",
+  "deadline": "2026-12-23",
+  "reviewDate": "",
+  "retainedValidation": "Proposed physical dimensional inspection and fit check; confirm further functional tests with actual engineering authority. Not completed.",
+  "checks": {
+    "p1": {
+      "status": "met",
+      "note": "Hypothetical scope and illustrative 6 mm threshold explicitly stated."
+    },
+    "p2": {
+      "status": "partial",
+      "note": "Indicative consequence and reversibility only; review requirement unresolved."
+    },
+    "m1": {
+      "status": "missing",
+      "note": "No actual model identity, revision or owner."
+    },
+    "m2": {
+      "status": "missing",
+      "note": "No verification or applicability evidence."
+    },
+    "m3": {
+      "status": "missing",
+      "note": "No validation evidence."
+    },
+    "m4": {
+      "status": "met",
+      "note": "Uncertainty and retained validation explicitly recorded as unresolved."
+    },
+    "m5": {
+      "status": "na",
+      "note": "Gate B example; no physical test authorisation requested."
+    },
+    "r1": {
+      "status": "missing",
+      "note": "Mandatory design controls not established."
+    },
+    "r2": {
+      "status": "missing",
+      "note": "No real reviewers or decision/risk owners identified."
+    },
+    "r3": {
+      "status": "partial",
+      "note": "Proposed reassessment trigger only; escalation route unconfirmed."
+    },
+    "v1": {
+      "status": "na",
+      "note": "No workflow adoption or quantified benefits assessed."
+    },
+    "v2": {
+      "status": "na",
+      "note": "No physical-test or workflow resource approval requested."
+    },
+    "w1": {
+      "status": "na",
+      "note": "No workflow adoption requested."
+    },
+    "w2": {
+      "status": "na",
+      "note": "No workflow pilot or adoption requested."
+    }
+  }
+}

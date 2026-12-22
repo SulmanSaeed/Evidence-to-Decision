@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If citing this software after publication, use the Figshare DOI below.
+title: 'Evidence-to-Decision (E2D): Research Software Prototype for Accountable Engineering and Innovation Decisions — Version 3.1'
+type: software
+version: '3.1'
+authors:
+- family-names: Saeed
+  given-names: Sulman
+  orcid: https://orcid.org/0009-0002-7673-8725
+abstract: Browser-based research prototype for structured evidence sufficiency, decision
+  rights and engineering handover. Includes selected rule and browser conformance
+  tests. Substantial AI assistance; no industrial validation or peer review claimed.
+keywords:
+- innovation management
+- digital prototyping
+- engineering decision support
+- research software
+license: MIT
+doi: 10.6084/m9.figshare.35458645
+references:
+  - type: report
+    title: "One Sample or a Thousand Parts? Evidence-to-Decision (E2D) V3.1: External Professional Evaluation, Software Development and UK Industry Applications"
+    authors:
+      - family-names: Saeed
+        given-names: Sulman
+    doi: 10.6084/m9.figshare.35458675
+    year: 2026

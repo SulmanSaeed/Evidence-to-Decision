@@ -29,8 +29,8 @@ jobs:
             "E2D-3.2.html": "0e1a4e770224a5271562c16b9d1acb1be722d2e2abc949de35bd22c096a4b39e",
             "LICENSE": "d7592b1758d8536fd47ceff00bd4c40eb0dee3fc9376116c15e33ec592be8ed3",
             "README.md": "7d69d2e5ee8e9be7eae97149266d733e144e231cd576035aa182752979cc1aa6",
-            "RESEARCH-REFERENCES.md": "672865dff41d1b12308e20e2e4222bfd7df3b7fd93bf08e2d75d7f1d5c75991",
-            "SHA256SUMS.txt": "0d1290b4cf81f2c7d9180fb3d013959b9fb4a1de67df4d8e0db1b386ef741f3",
+            "RESEARCH-REFERENCES.md": "672865dff41d1b12308e20e2e4222bfd7df3b7fd93bf08e2d75d7f1d5c75991e",
+            "SHA256SUMS.txt": "0d1290b4cf81f2c70da4c5d2e09f9dfdea9340849fea6225d525222bfb9df2d5",
             "rules-test.cjs": "3dfbd9b77539691a88d508330798badc176b050fc091579b83b44833eaac8cb0",
           }
           def get(url):

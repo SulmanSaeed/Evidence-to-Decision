@@ -2,6 +2,22 @@
 Sulman Saeed • December 2026 • MIT (see LICENSE)
 Baseline: https://doi.org/10.5281/zenodo.25122695
 
+## Researcher and current research programme
+
+**Sulman Saeed — Research Consultant, Applied Innovation Research Ltd, UK.**
+
+E2D research explores evidence sufficiency, digital prototyping, innovation management and accountable engineering decisions.
+
+- [Researcher profile](https://appliedinnovationresearch.co.uk/researchers/sulman-saeed/)
+- [Open research](https://appliedinnovationresearch.co.uk/open-research/)
+- [Google Scholar](https://scholar.google.com/citations?user=JE0BopMAAAAJ)
+- [ORCID](https://orcid.org/0009-0002-7673-8725)
+- [LinkedIn](https://www.linkedin.com/in/sulmansaeed/)
+- [Later E2D 3.2 release on Figshare](https://doi.org/10.6084/m9.figshare.35471101)
+- [Open research records on Zenodo](https://doi.org/10.5281/zenodo.25643639)
+
+This repository contains version 3.1; version 3.2 is a separate release. The original version-specific documentation follows below.
+
 ## Try the prototype
 Extract the ZIP, open E2D_Assessment_Tool_v3_1.html locally in a modern browser and import examples/A.json. It represents a fictional workflow pilot. Use the expanded view to inspect all 14 criteria. Ready means the record passes selected rules. Only an authorised human can decide. Never enter sensitive data or rely on this prototype for operational release.
 

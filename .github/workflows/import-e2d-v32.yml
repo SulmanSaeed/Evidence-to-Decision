@@ -1,0 +1,85 @@
+name: Import verified E2D V3.2 Figshare archive
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-e2d-v32.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Download and verify public Figshare release
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import io, json, pathlib, hashlib, urllib.request, zipfile, sys
+
+          article_id = 35471101
+          expected = {
+            "CHANGELOG.md": "29d9f1d8fc6a9d1ef2b32662ecec4ff06adec5802345a4955f45244a615a2de9",
+            "CITATION.cff": "caa5dd899f7d8f7aef2c80cf488ab07a2915e18f9e10926440849d9a32cca830",
+            "E2D-3.2.html": "0e1a4e770224a5271562c16b9d1acb1be722d2e2abc949de35bd22c096a4b39e",
+            "LICENSE": "d7592b1758d8536fd47ceff00bd4c40eb0dee3fc9376116c15e33ec592be8ed3",
+            "README.md": "7d69d2e5ee8e9be7eae97149266d733e144e231cd576035aa182752979cc1aa6",
+            "RESEARCH-REFERENCES.md": "672865dff41d1b12308e20e2e4222bfd7df3b7fd93bf08e2d75d7f1d5c75991",
+            "SHA256SUMS.txt": "0d1290b4cf81f2c7d9180fb3d013959b9fb4a1de67df4d8e0db1b386ef741f3",
+            "rules-test.cjs": "3dfbd9b77539691a88d508330798badc176b050fc091579b83b44833eaac8cb0",
+          }
+          def get(url):
+              req=urllib.request.Request(url,headers={"User-Agent":"E2D-v3.2-github-verification/1.0"})
+              with urllib.request.urlopen(req,timeout=40) as res: return res.read()
+
+          meta=json.loads(get("https://api.figshare.com/v2/articles/"+str(article_id)))
+          if str(meta.get("doi","")).lower().rstrip("/").split("doi.org/")[-1] != "10.6084/m9.figshare.35471101":
+              raise SystemExit("Figshare DOI does not match intended release")
+          files=meta.get("files",[])
+          extracted=None
+          # Look for an archive matching all eight exact locally verified checksums.
+          for f in files:
+              if not str(f.get("name","")).lower().endswith(".zip"): continue
+              try:
+                  data=get(f["download_url"])
+                  if len(data)>20000000: continue
+                  with zipfile.ZipFile(io.BytesIO(data)) as z:
+                      names=z.namelist()
+                      by_base={pathlib.PurePosixPath(n).name:n for n in names if not n.endswith("/")}
+                      if not set(expected).issubset(by_base): continue
+                      candidate={name:z.read(by_base[name]) for name in expected}
+                      if all(hashlib.sha256(candidate[n]).hexdigest()==h for n,h in expected.items()):
+                          extracted=candidate
+                          break
+              except Exception as e:
+                  print("Skip candidate ZIP:",f.get("name"),str(e))
+          # Also support Figshare records that publish each release component as a separate file.
+          if extracted is None:
+              by_name={f.get("name"):f for f in files}
+              if set(expected).issubset(by_name):
+                  candidate={n:get(by_name[n]["download_url"]) for n in expected}
+                  if all(hashlib.sha256(candidate[n]).hexdigest()==h for n,h in expected.items()):
+                      extracted=candidate
+          if extracted is None:
+              print("Figshare files:",[(f.get("name"),f.get("size")) for f in files])
+              raise SystemExit("Could not match the exact vetted V3.2 release; no files published")
+          folder=pathlib.Path("v3.2")
+          folder.mkdir(exist_ok=True)
+          for name,blob in extracted.items():
+              (folder/name).write_bytes(blob)
+          print("Verified and staged",len(extracted),"original release files under v3.2/")
+          PY
+      - name: Commit the verified release
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v3.2
+          if git diff --cached --quiet; then echo "Release files already current"; exit 0; fi
+          git commit -m "Publish checksum-verified E2D V3.2 software release"
+          git push

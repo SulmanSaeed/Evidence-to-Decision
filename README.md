@@ -1,4 +1,4 @@
-# Evidence-to-Decision 3.1 | Research software candidate
+# Evidence-to-Decision (E2D) | Research software — V3.2 and V3.1
 Sulman Saeed • December 2026 • MIT (see LICENSE)
 Baseline: https://doi.org/10.5281/zenodo.25122695
 
@@ -17,7 +17,15 @@ E2D research explores evidence sufficiency, digital prototyping, innovation mana
 - [E2D 3.2 citable archive on Figshare](https://doi.org/10.6084/m9.figshare.35471101)
 - [Open research records on Zenodo](https://doi.org/10.5281/zenodo.25643639)
 
-This repository contains version 3.1; version 3.2 is a separate release. The original version-specific documentation follows below.
+## Latest release: E2D V3.2
+
+- [Software, licence, citation metadata and verification script](v3.2/)
+- [Online research prototype](https://appliedinnovationresearch.co.uk/e2d/v3-2/)
+- [Version-specific archival DOI](https://doi.org/10.6084/m9.figshare.35471101)
+
+V3.2 is a research prototype for supporting accountable human review, not an operational authorisation system. The original V3.1 documentation and files are retained below.
+
+## Earlier release: E2D V3.1
 
 ## Try the prototype
 Extract the ZIP, open E2D_Assessment_Tool_v3_1.html locally in a modern browser and import examples/A.json. It represents a fictional workflow pilot. Use the expanded view to inspect all 14 criteria. Ready means the record passes selected rules. Only an authorised human can decide. Never enter sensitive data or rely on this prototype for operational release.

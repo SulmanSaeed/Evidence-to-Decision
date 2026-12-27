@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived Figshare release."
+title: "Evidence-to-Decision (E2D) V3.2: Interactive Research Software for Accountable Digital Innovation"
+type: software
+authors:
+  - family-names: Saeed
+    given-names: Sulman
+    orcid: https://orcid.org/0009-0002-7673-8725
+version: '3.2'
+license: MIT
+url: https://appliedinnovationresearch.co.uk/e2d/v3-2/

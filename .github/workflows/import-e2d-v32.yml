@@ -38,8 +38,9 @@ jobs:
               with urllib.request.urlopen(req,timeout=40) as res: return res.read()
 
           meta=json.loads(get("https://api.figshare.com/v2/articles/"+str(article_id)))
-          if str(meta.get("doi","")).lower().rstrip("/").split("doi.org/")[-1] != "10.6084/m9.figshare.35471101":
-              raise SystemExit("Figshare DOI does not match intended release")
+          doi=str(meta.get("doi","")).lower().rstrip("/").split("doi.org/")[-1]
+          if doi != "10.6084/m9.figshare.35471101" and not (doi.startswith("10.6084/m9.figshare.35471101.v") and doi.rsplit(".v",1)[-1].isdigit()):
+              raise SystemExit("Figshare DOI does not match intended release: "+str(meta.get("doi")))
           files=meta.get("files",[])
           extracted=None
           # Look for an archive matching all eight exact locally verified checksums.

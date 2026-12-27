@@ -13,7 +13,8 @@ E2D research explores evidence sufficiency, digital prototyping, innovation mana
 - [Google Scholar](https://scholar.google.com/citations?user=JE0BopMAAAAJ)
 - [ORCID](https://orcid.org/0009-0002-7673-8725)
 - [LinkedIn](https://www.linkedin.com/in/sulmansaeed/)
-- [Later E2D 3.2 release on Figshare](https://doi.org/10.6084/m9.figshare.35471101)
+- [E2D 3.2 public software and source files on GitHub](v3.2/)
+- [E2D 3.2 citable archive on Figshare](https://doi.org/10.6084/m9.figshare.35471101)
 - [Open research records on Zenodo](https://doi.org/10.5281/zenodo.25643639)
 
 This repository contains version 3.1; version 3.2 is a separate release. The original version-specific documentation follows below.
